@@ -1,4 +1,7 @@
 {
+    "status_bar": {
+        "line_endings_button": true
+    },
     "theme": {
         "mode": "dark",
         "light": "Ayu Light",
